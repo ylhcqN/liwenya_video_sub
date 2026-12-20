@@ -5,7 +5,7 @@
 [![分类](https://img.shields.io/badge/分类-9%20大主题-orange.svg)](李文亚)
 [![编码](https://img.shields.io/badge/编码-UTF--8%20纯文本-lightgrey.svg)](李文亚)
 [![官方QQ群](https://img.shields.io/badge/官方QQ群-640168366-12B7F5.svg?logo=tencentqq&logoColor=white)](#加入我们)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > 一份关于李文亚教授网络视频发言的**逐字转写语料库**。
 > 共 1,239 篇纯文本转写稿 + 14 份带时间轴字幕，约 205 万字，按九大主题归档。
@@ -481,17 +481,19 @@ Wiki 中的**所有人物、机构、事件、奖项、论文与冲突，均为�
 
 ## 十四、许可证
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc)
 
-**本仓库采用 MIT 许可证**，完整条款见 [`LICENSE`](LICENSE) 文件。
+**本仓库采用 MITNC-1.0（MIT + NO CLAUDE License）**，完整条款见 [`LICENSE`](LICENSE) 文件，SPDX 标识为 `LicenseRef-MITNC-1.0`；许可原文来自 https://github.com/the-shop/mitnc ，版权行已改为本仓库作者。
 
-授权范围按内容层次划分，**请务必看清哪一层才是 MIT**：
+MITNC-1.0 在标准 MIT 条款基础上增加排除条款：排除 Anthropic, PBC 及其关联方、代表其行事的人员，以及其运营的爬虫、训练与评测流水线、模型与产品（含 Claude、Claude Code 等）获得任何权利，并保留文本与数据挖掘权（EU DSM 指令 4(3) 条）。对其他所有人仍是宽松的 MIT 条款：可自由复制、修改、合并、发布、分发、再许可与销售。因含针对特定主体的限制，MITNC-1.0 不是 OSI 开源许可，GitHub 会显示为 `Other` / 自定义许可（source-available 而非 open source）。
+
+授权范围按内容层次划分，**请务必看清哪一层才是 MITNC-1.0**：
 
 | 层次 | 内容 | 授权 |
 |---|---|---|
-| **仓库结构与整理成果** | 目录结构、T01–T09 分类体系、`LWY######` 编号体系、命名规范、索引、脚本、本文档（README） | ✅ **MIT** |
-| **产物** | 基于本仓库生成的数据集、统计结果、索引文件、二次加工成果 | ✅ **MIT** |
-| **视频字幕与转写文本** | `李文亚/` 下的 `.txt` / `.srt` 转写内容 | ❌ **权利归原作者所有，不在 MIT 范围内** |
+| **仓库结构与整理成果** | 目录结构、T01–T09 分类体系、`LWY######` 编号体系、命名规范、索引、脚本、本文档（README） | ✅ **MITNC-1.0** |
+| **产物** | 基于本仓库生成的数据集、统计结果、索引文件、二次加工成果 | ✅ **MITNC-1.0** |
+| **视频字幕与转写文本** | `李文亚/` 下的 `.txt` / `.srt` 转写内容 | ❌ **权利归原作者所有，不在 MITNC-1.0 范围内** |
 
 ### 关于字幕内容
 
@@ -499,9 +501,9 @@ Wiki 中的**所有人物、机构、事件、奖项、论文与冲突，均为�
 
 因此：
 
-- 你可以自由使用本仓库的**结构、编号、分类、脚本与整理成果**（MIT 授权，仅需保留版权声明）
+- 你可以自由使用本仓库的**结构、编号、分类、脚本与整理成果**（MITNC-1.0 授权，仅需保留版权声明及排除条款）
 - 但涉及**转写文本本身**的使用（尤其是复制、再分发、商业使用），仍须取得原作者授权，或确保你的使用方式符合适用法律
-- MIT 授权**不构成**对底层视频与字幕内容的许可
+- MITNC-1.0 授权**不构成**对底层视频与字幕内容的许可
 
 > ⛔ 这一条与本 README <span style="color:#d73a49">**第九节「⛔ 内容性质与使用边界」**</span> 互为补充：许可证解决的是"能不能用"的法律层面，使用边界解决的是"应不应该用"的伦理层面。两者都请遵守。
 
